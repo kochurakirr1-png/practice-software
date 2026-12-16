@@ -81,6 +81,7 @@ for (let i = 0; i < tbody.rows.length; i++) {
     minRow = r;
   }
 }
+console.log(minRow.cells[0].textContent + " (" + minRow.cells[2].textContent + ")");
 
 // 1.4
 const titles = [...document.querySelectorAll("tr.book td:first-child")].map(td => td.textContent);
